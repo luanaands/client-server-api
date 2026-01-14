@@ -1,4 +1,4 @@
-module client-server
+module github.com/luanaands/client-server-api
 
 go 1.25.0
 
